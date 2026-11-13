@@ -1,0 +1,250 @@
+crt_code,er_emissieoorzaak,year,co2,other_ghg,total_ghg,unit
+1.A.1.a.i,"SBI 35: Decentrale productie elektriciteit, algemeen",1990,0.0,0.00047533169895271586,0.00047533169895271586,kton CO2-eq
+1.A.1.a.i,SBI 35: Productie en distributie van elektriciteit en gas,1990,0.05921324983076923,0.008483387877760365,0.06769663770852959,kton CO2-eq
+1.A.2.d,"SBI 17.1/17.2: Vervaardiging van pulp, papier, karton, papier- en kartonwaren",1990,0.4532658215969579,0.0031776266721875567,0.45644344826914546,kton CO2-eq
+1.A.2.d,SBI 17: Vervaardiging van papier en karton (afvalwaterbehandeling),1990,0.0,0.0020509519848954743,0.0020509519848954743,kton CO2-eq
+1.A.2.d,"SBI 18/58: Uitgeverijen, drukkerijen, reproductie van opgenomen media",2023,0.040793866324396,0.00013484437873962163,0.040928710703135626,kton CO2-eq
+1.A.2.e,SBI 10-12: Voedings- & genotmiddelenindustrie,1990,4.28741827227193,0.010636030030013264,4.298054302301943,kton CO2-eq
+1.A.2.e,SBI 10-12: Voedings- & genotmiddelenindustrie,2023,0.8344242802488362,0.0027736071988469714,0.8371978874476832,kton CO2-eq
+1.A.2.e,SBI 10.1: Slachterijen en vleesverwerking,1990,0.014432247488311949,0.0,0.014432247488311949,kton CO2-eq
+1.A.2.f,SBI 23: Bouwmaterialen- en glasindustrie,2023,0.03601945072254839,0.00011906251828656629,0.03613851324083496,kton CO2-eq
+1.A.2.g,SBI 13.20: Weven van textiel,2023,0.0,7.860550458715596e-07,7.860550458715596e-07,kton CO2-eq
+1.A.2.g,SBI 25: Metaalproductenindustrie (exclusief machinebouw),1990,0.45323975429481,0.0,0.45323975429481,kton CO2-eq
+1.A.2.g,SBI 25: Metaalproductenindustrie (exclusief machinebouw),2023,0.14854153532818687,0.0,0.14854153532818687,kton CO2-eq
+1.A.2.g,SBI 26: Vervaardiging computers en elektronische en optische apparatuur,2023,0.02190342080408472,7.24018936344129e-05,0.02197582269771913,kton CO2-eq
+1.A.2.g.i,SBI 28: Machinebouw,2023,0.0535228506129565,0.00017692011543561507,0.05369977072839212,kton CO2-eq
+1.A.2.g.ii,SBI 29: Auto-industrie,2023,0.003594251211037834,1.1880819722436652e-05,0.003606132030760271,kton CO2-eq
+1.A.2.g.ii,SBI 30: Overige transportmiddelen,2023,0.07977516552765171,0.0002636973055869625,0.08003886283323867,kton CO2-eq
+1.A.2.g.iv,"SBI 16: Houtindustrie en vervaardiging van artikelen van hout, kurk, riet en vlechtwerk (geen meubels)",1990,0.05396653641526352,0.0011989555462787686,0.05516549196154229,kton CO2-eq
+1.A.2.g.iv,"SBI 16: Houtindustrie en vervaardiging van artikelen van hout, kurk, riet en vlechtwerk (geen meubels)",2023,0.00856955913532953,0.00012351433384419043,0.00869307346917372,kton CO2-eq
+1.A.2.g.v,SBI 41-43: Bouwnijverheid,1990,0.2199961488724165,0.0009012655751446002,0.2208974144475611,kton CO2-eq
+1.A.2.g.v,SBI 41-43: Bouwnijverheid,2023,0.18324708120936412,0.0009924927885305549,0.18423957399789467,kton CO2-eq
+1.A.2.g.vi,SBI 13/14: Vervaardiging van textiel en kleding,1990,0.32708225415556913,0.001130574835645553,0.3282128289912147,kton CO2-eq
+1.A.2.g.vi,SBI 13/14: Vervaardiging van textiel en kleding,2023,0.2586360241610623,0.0008549229857189243,0.2594909471467812,kton CO2-eq
+1.A.2.g.viii,SBI 25: Metaalproductenindustrie (exclusief machinebouw),1990,0.0,0.0016020612584788387,0.0016020612584788387,kton CO2-eq
+1.A.2.g.viii,SBI 25: Metaalproductenindustrie (exclusief machinebouw),2023,0.0,0.0004910049684646013,0.0004910049684646013,kton CO2-eq
+1.A.2.g.viii,SBI 31/32: Vervaardiging van meubels en overige goederen,1990,0.01467636660295557,0.00028344165773157423,0.014959808260687145,kton CO2-eq
+1.A.2.g.viii,SBI 31/32: Vervaardiging van meubels en overige goederen,2023,0.03825379164218039,0.0001758942328490821,0.03842968587502947,kton CO2-eq
+1.A.3.a,"Vliegverkeer, LTO, nationaal, Approach",2023,1.2539009978515435e-06,9.759640643424198e-09,1.2636606384949677e-06,kton CO2-eq
+1.A.3.a,"Vliegverkeer, LTO, nationaal, Climb Out",2023,9.51738166209124e-07,7.427675994728199e-09,9.59165842203852e-07,kton CO2-eq
+1.A.3.b,"Koelaggregaten zware bedrijfsvoertuigen excl. autobussen, bebouwde kom",1990,0.045292121105067744,0.0002227169401621658,0.04551483804522991,kton CO2-eq
+1.A.3.b,"Koelaggregaten zware bedrijfsvoertuigen excl. autobussen, bebouwde kom",2023,0.050294726504143315,0.000247316471827646,0.05054204297597096,kton CO2-eq
+1.A.3.b,"Koelaggregaten zware bedrijfsvoertuigen excl. autobussen, buitenweg",1990,0.11783333579360727,0.0005794270472821131,0.11841276284088939,kton CO2-eq
+1.A.3.b,"Koelaggregaten zware bedrijfsvoertuigen excl. autobussen, buitenweg",2023,0.0788382239289543,0.0003876746677538963,0.0792258985967082,kton CO2-eq
+1.A.3.b,"Uitlaatgassen autobussen ov, bebouwde kom",1990,0.5705722202517605,0.006287763197655279,0.5768599834494157,kton CO2-eq
+1.A.3.b,"Uitlaatgassen autobussen ov, bebouwde kom",2023,0.17545766398016746,0.002580106271535966,0.17803777025170342,kton CO2-eq
+1.A.3.b,"Uitlaatgassen autobussen ov, buitenweg",1990,0.3532374102097127,0.005363438738019447,0.35860084894773214,kton CO2-eq
+1.A.3.b,"Uitlaatgassen autobussen ov, buitenweg",2023,0.016505838519022948,0.00033274449186765267,0.0168385830108906,kton CO2-eq
+1.A.3.b,"Uitlaatgassen autobussen ov, koude start",2023,0.0,4.141071418501574e-05,4.141071418501574e-05,kton CO2-eq
+1.A.3.b,"Uitlaatgassen autobussen touringcars, bebouwde kom",1990,0.04024447677986821,0.0004454645159524259,0.04068994129582064,kton CO2-eq
+1.A.3.b,"Uitlaatgassen autobussen touringcars, bebouwde kom",2023,0.019097009094347358,0.00020123259137098823,0.019298241685718347,kton CO2-eq
+1.A.3.b,"Uitlaatgassen autobussen touringcars, buitenweg",1990,0.1519200341230668,0.002319642831244144,0.15423967695431093,kton CO2-eq
+1.A.3.b,"Uitlaatgassen autobussen touringcars, buitenweg",2023,0.007643638810052092,0.00012712412730270416,0.007770762937354796,kton CO2-eq
+1.A.3.b,"Uitlaatgassen autobussen touringcars, koude start",2023,0.0,2.0854781255311682e-05,2.0854781255311682e-05,kton CO2-eq
+1.A.3.b,"Uitlaatgassen bromfietsen, bebouwde kom",1990,0.12706553788300506,0.01979664817222832,0.14686218605523338,kton CO2-eq
+1.A.3.b,"Uitlaatgassen bromfietsen, bebouwde kom",2023,0.07680348157958204,0.0031390108356506895,0.07994249241523273,kton CO2-eq
+1.A.3.b,"Uitlaatgassen bromfietsen, buitenweg",1990,0.1302639493842009,0.019370708110537913,0.1496346574947388,kton CO2-eq
+1.A.3.b,"Uitlaatgassen bromfietsen, buitenweg",2023,0.03975488136595552,0.001309127904426239,0.04106400927038176,kton CO2-eq
+1.A.3.b,"Uitlaatgassen brommobielen, bebouwde kom",2023,0.0015306854160244965,2.2910503858366138e-05,0.0015535959198828627,kton CO2-eq
+1.A.3.b,"Uitlaatgassen brommobielen, buitenweg",2023,0.0016383121493945129,3.8363016015848666e-05,0.0016766751654103615,kton CO2-eq
+1.A.3.b,"Uitlaatgassen lichte bedrijfsvoertuigen, bebouwde kom",1990,1.9346771687341735,0.015531580133896166,1.9502087488680697,kton CO2-eq
+1.A.3.b,"Uitlaatgassen lichte bedrijfsvoertuigen, bebouwde kom",2023,1.304977128296398,0.0189380839192878,1.3239152122156859,kton CO2-eq
+1.A.3.b,"Uitlaatgassen lichte bedrijfsvoertuigen, buitenweg",1990,2.0576543745659057,0.009926742647727216,2.067581117213633,kton CO2-eq
+1.A.3.b,"Uitlaatgassen lichte bedrijfsvoertuigen, buitenweg",2023,2.5573000010791187,0.020203389953325296,2.577503391032444,kton CO2-eq
+1.A.3.b,"Uitlaatgassen lichte bedrijfsvoertuigen, koude start",2023,0.0,0.0020910072533644325,0.0020910072533644325,kton CO2-eq
+1.A.3.b,"Uitlaatgassen motorfietsen, bebouwde kom",1990,0.029505344988378326,0.001082322754773852,0.030587667743152178,kton CO2-eq
+1.A.3.b,"Uitlaatgassen motorfietsen, bebouwde kom",2023,0.0900036828127545,0.0011726590469453167,0.09117634185969982,kton CO2-eq
+1.A.3.b,"Uitlaatgassen motorfietsen, buitenweg",1990,0.13750139310940385,0.003694161493262919,0.14119555460266678,kton CO2-eq
+1.A.3.b,"Uitlaatgassen motorfietsen, buitenweg",2023,0.21170364430161065,0.0025055247855958846,0.21420916908720652,kton CO2-eq
+1.A.3.b,"Uitlaatgassen personenauto's, bebouwde kom",1990,8.897569041627078,0.18192372664285517,9.079492768269933,kton CO2-eq
+1.A.3.b,"Uitlaatgassen personenauto's, bebouwde kom",2023,8.146737111605944,0.05693508760854066,8.203672199214484,kton CO2-eq
+1.A.3.b,"Uitlaatgassen personenauto's, buitenweg",1990,18.961820636743475,0.21156045392363065,19.173381090667107,kton CO2-eq
+1.A.3.b,"Uitlaatgassen personenauto's, buitenweg",2023,10.517409953189324,0.09139965739305067,10.608809610582375,kton CO2-eq
+1.A.3.b,"Uitlaatgassen personenauto's, koude start",2023,0.0,0.04052130535245295,0.04052130535245295,kton CO2-eq
+1.A.3.b,"Uitlaatgassen zware bedrijfsvoertuigen excl. autobussen, bebouwde kom",1990,2.298630023849231,0.01334597987856332,2.3119760037277945,kton CO2-eq
+1.A.3.b,"Uitlaatgassen zware bedrijfsvoertuigen excl. autobussen, bebouwde kom",2023,1.1535889679965334,0.013213662585145326,1.1668026305816788,kton CO2-eq
+1.A.3.b,"Uitlaatgassen zware bedrijfsvoertuigen excl. autobussen, buitenweg",1990,5.459889263210356,0.02521885308004417,5.485108116290401,kton CO2-eq
+1.A.3.b,"Uitlaatgassen zware bedrijfsvoertuigen excl. autobussen, buitenweg",2023,2.023530023053796,0.032822698424533295,2.056352721478329,kton CO2-eq
+1.A.3.b,"Uitlaatgassen zware bedrijfsvoertuigen excl. autobussen, koude start",2023,0.0,0.0009484027112125166,0.0009484027112125166,kton CO2-eq
+1.A.3.b,"Wegverkeer 2-takt, smeermiddelen gebruik",1990,0.003697543725641882,0.0,0.003697543725641882,kton CO2-eq
+1.A.3.b,"Wegverkeer 2-takt, smeermiddelen gebruik",2023,0.00024238106289605575,0.0,0.00024238106289605575,kton CO2-eq
+1.A.3.b.iii,Mobiele werktuigen HDO,1990,0.6029746183746506,0.005414376794965134,0.6083889951696158,kton CO2-eq
+1.A.3.b.iii,Mobiele werktuigen HDO,2023,0.3502168726530874,0.0031908009472788484,0.35340767360036623,kton CO2-eq
+1.A.3.b.iii,Mobiele werktuigen consumenten,1990,0.17396977477091222,0.007920327997689002,0.1818901027686012,kton CO2-eq
+1.A.3.b.iii,Mobiele werktuigen consumenten,2023,0.09260432833827177,0.002329909942861223,0.094934238281133,kton CO2-eq
+1.A.3.b.iii,Mobiele werktuigen industrie,1990,0.16779967312401126,0.001034446458633175,0.16883411958264444,kton CO2-eq
+1.A.3.b.iii,Mobiele werktuigen industrie,2023,0.2164756620920451,0.001373520069110597,0.2178491821611557,kton CO2-eq
+1.A.3.b.iii,Mobiele werktuigen landbouw,1990,1.0082224692278339,0.0046612269628466,1.0128836961906804,kton CO2-eq
+1.A.3.b.iii,Mobiele werktuigen landbouw,2023,1.7029039584675363,0.013713253371982384,1.7166172118395187,kton CO2-eq
+1.A.3.b.iii,"Mobiele werktuigen, bouwsector",1990,3.5022430051603086,0.011296765269876588,3.513539770430185,kton CO2-eq
+1.A.3.b.iii,"Mobiele werktuigen, bouwsector",2023,1.5017794696305486,0.011447358442829535,1.5132268280733783,kton CO2-eq
+1.A.3.d,Binnenvaart nationaal,1990,0.008665641299375876,7.078728783734859e-05,0.008736428587213225,kton CO2-eq
+1.A.3.d,Binnenvaart nationaal,2023,0.00733966176663269,6.529979655610493e-05,0.007404961563188796,kton CO2-eq
+1.A.3.d,Binnenvaart nationaal duwvaart,2023,0.001507063812751466,1.1598637704830177e-05,0.0015186624504562962,kton CO2-eq
+1.A.3.d,Binnenvaart passagiers- en veerboten,1990,0.0024398905566283395,2.1471830556688893e-05,0.0024613623871850283,kton CO2-eq
+1.A.3.d,Binnenvaart passagiers- en veerboten,2023,0.0020294516827365694,1.7859834956709136e-05,0.0020473115176932784,kton CO2-eq
+1.A.3.d,Recreatievaart uitlaatgassen,1990,0.15344134133792933,0.0014604424494637665,0.1549017837873931,kton CO2-eq
+1.A.3.d,Recreatievaart uitlaatgassen,2023,0.47425937231814486,0.0037314082312853414,0.47799078054943017,kton CO2-eq
+1.A.3.e,Gastransport,1990,0.5287328756056594,0.44636869026598025,0.9751015658716397,kton CO2-eq
+1.A.3.e,Gastransport,2023,0.03823515707016963,0.0686582072813446,0.10689336435151423,kton CO2-eq
+1.A.4.a.i,"Handel, diensten, overheid",1990,7.586976681562675,0.04601858109200448,7.6329952626546795,kton CO2-eq
+1.A.4.a.i,"Handel, diensten, overheid",2023,5.547604828277434,0.03421051136354945,5.5818153396409835,kton CO2-eq
+1.A.4.a.i,SBI 36: Winning en distributie van water,1990,0.014093824425366936,4.617712545001384e-05,0.01414000155081695,kton CO2-eq
+1.A.4.a.i,SBI 37: Afvalwaterinzameling en -behandeling,1990,0.557330893225102,0.0010219692717321368,0.5583528624968341,kton CO2-eq
+1.A.4.a.i,SBI 37: Afvalwaterinzameling en -behandeling,2023,2.28879177,0.0045287584,2.2933205284000002,kton CO2-eq
+1.A.4.a.i,SBI 38.3: Voorbereiding tot recycling,2023,0.054472680560257586,0.00018005978423362465,0.05465274034449121,kton CO2-eq
+1.A.4.b,Houtverbranding Consumenten Buitenshuis,1990,0.08268308744933747,0.006983767922060111,0.08966685537139758,kton CO2-eq
+1.A.4.b,Houtverbranding Consumenten Buitenshuis,2023,0.14363342423170428,0.012131894582427916,0.1557653188141322,kton CO2-eq
+1.A.4.b,Roken van sigaren,1990,0.0011159419553372545,0.0,0.0011159419553372545,kton CO2-eq
+1.A.4.b,Roken van sigaren,2023,0.0007623199438941281,0.0,0.0007623199438941281,kton CO2-eq
+1.A.4.b,Roken van sigaretten,1990,0.015395280036041604,0.0,0.015395280036041604,kton CO2-eq
+1.A.4.b,Roken van sigaretten,2023,0.0049895591818443445,0.0,0.0049895591818443445,kton CO2-eq
+1.A.4.b,"SBI: Huishoudens, verbrandingsemissies (gasslip)",1990,0.0,0.5302449218310877,0.5302449218310877,kton CO2-eq
+1.A.4.b,"SBI: Huishoudens, verbrandingsemissies (gasslip)",2023,0.0,0.27310675701113146,0.27310675701113146,kton CO2-eq
+1.A.4.b,"Vuurhaarden consumenten, hoofdverwarming woningen",1990,27.17190843180343,0.08836237332569502,27.260270805129124,kton CO2-eq
+1.A.4.b,"Vuurhaarden consumenten, hoofdverwarming woningen",2023,15.092246424571078,0.049557174904868995,15.141803599475947,kton CO2-eq
+1.A.4.b,"Vuurhaarden consumenten, koken",1990,0.8600037529829065,0.0028009324164515615,0.8628046853993581,kton CO2-eq
+1.A.4.b,"Vuurhaarden consumenten, koken",2023,0.4985529575027915,0.001642509248187456,0.5001954667509789,kton CO2-eq
+1.A.4.b,"Vuurhaarden consumenten, warm water voorziening",1990,5.682396414741955,0.01850084665379274,5.700897261395748,kton CO2-eq
+1.A.4.b,"Vuurhaarden consumenten, warm water voorziening",2023,3.858329931187973,0.012708898745135469,3.8710388299331084,kton CO2-eq
+1.A.4.b.i,Houtskoolverbruik door consumenten: barbecuen,1990,0.04220214109702874,0.002209960335125657,0.04441210143215439,kton CO2-eq
+1.A.4.b.i,Houtskoolverbruik door consumenten: barbecuen,2023,0.044324620018358345,0.00232110621792564,0.046645726236283984,kton CO2-eq
+1.A.4.b.i,"Vuurhaarden consumenten, sfeerverwarming woning",1990,2.5013760632630144,0.20308551508343156,2.704461578346446,kton CO2-eq
+1.A.4.b.i,"Vuurhaarden consumenten, sfeerverwarming woning",2023,4.652110781303189,0.19274661988352226,4.844857401186711,kton CO2-eq
+1.A.4.c.i,Aardgasverbruik landbouw (WKK),1990,0.12808919011236436,0.0,0.12808919011236436,kton CO2-eq
+1.A.4.c.i,Aardgasverbruik landbouw (WKK),2023,0.6895478279595002,0.15896953937938907,0.8485173673388893,kton CO2-eq
+1.A.4.c.i,Aardgasverbruik landbouw (niet WKK),1990,3.3360986822523753,0.0,3.3360986822523753,kton CO2-eq
+1.A.4.c.i,Aardgasverbruik landbouw (niet WKK),2023,0.34540677190448577,0.006144277677896157,0.3515510495823819,kton CO2-eq
+1.B.2.b,Gasdistributie,1990,0.00047295543435025894,0.449812929835181,0.4502858852695313,kton CO2-eq
+1.B.2.b,Gasdistributie,2023,0.00039059930148326456,0.3568635089025399,0.3572541082040232,kton CO2-eq
+2.A.4.d,Overig kalksteen gebruik (wegenbouw) (CBS),1990,0.2997434392608955,0.0,0.2997434392608955,kton CO2-eq
+2.A.4.d,Overig kalksteen gebruik (wegenbouw) (CBS),2023,0.29751103404276563,0.0,0.29751103404276563,kton CO2-eq
+2.D.1,Binnenvaart smeermiddelen gebruik,1990,2.515113847142788e-05,0.0,2.515113847142788e-05,kton CO2-eq
+2.D.1,Binnenvaart smeermiddelen gebruik,2023,2.1782869429139234e-05,0.0,2.1782869429139234e-05,kton CO2-eq
+2.D.1,Luchtvaart smeermiddelen gebruik,1990,0.00013218859557159176,0.0,0.00013218859557159176,kton CO2-eq
+2.D.1,Luchtvaart smeermiddelen gebruik,2023,0.00012775734646746,0.0,0.00012775734646746,kton CO2-eq
+2.D.1,"Wegverkeer overig, smeermiddelen gebruik",1990,0.05413094601809232,0.0,0.05413094601809232,kton CO2-eq
+2.D.1,"Wegverkeer overig, smeermiddelen gebruik",2023,0.05309854708063778,0.0,0.05309854708063778,kton CO2-eq
+2.D.2,Branden van kaarsen,1990,0.15840808708415446,0.0002628663272572199,0.15867095341141169,kton CO2-eq
+2.D.2,Branden van kaarsen,2023,0.34969775661685737,0.0005802971718427981,0.3502780537887002,kton CO2-eq
+2.D.4,Roken van sigaren,1990,0.0,0.0002382542400846599,0.0002382542400846599,kton CO2-eq
+2.D.4,Roken van sigaren,2023,0.0,0.0001627557401755595,0.0001627557401755595,kton CO2-eq
+2.D.4,Roken van sigaretten,1990,0.0,0.0032869010151778963,0.0032869010151778963,kton CO2-eq
+2.D.4,Roken van sigaretten,2023,0.0,0.0010652737138720563,0.0010652737138720563,kton CO2-eq
+2.E.1,"SBI 25-33/95: Metalelektro (exclusief SBI 30.1/33.15), productie van halfgeleiders (PBL)",1990,0.0,0.021935123204724908,0.021935123204724908,kton CO2-eq
+2.E.1,"SBI 25-33/95: Metalelektro (exclusief SBI 30.1/33.15), productie van halfgeleiders (PBL)",2023,0.0,0.02475818825677359,0.02475818825677359,kton CO2-eq
+2.F.1.e,Wegverkeer airco mobiel,2023,0.0,0.3661620475597789,0.3661620475597789,kton CO2-eq
+2.G.2.e,Oplosmiddel- en ander productgebruik: overig,2023,0.0,0.14260116740053858,0.14260116740053858,kton CO2-eq
+2.G.3.b,"Oplosmiddel- en ander productgebruik: spuitbussen, drijfgas/oplosmiddel, consumenten",1990,0.0,0.03847547101161494,0.03847547101161494,kton CO2-eq
+2.G.3.b,"Oplosmiddel- en ander productgebruik: spuitbussen, drijfgas/oplosmiddel, consumenten",2023,0.0,0.06331845516837253,0.06331845516837253,kton CO2-eq
+2.G.4,Afsteken vuurwerk,1990,0.0003720234543268433,0.004609435111847332,0.0049814585661741755,kton CO2-eq
+2.G.4,Afsteken vuurwerk,2023,0.0011115602801321308,0.013772424626955044,0.014883984907087174,kton CO2-eq
+2.G.4,Ontgassen drinkwater,1990,0.0,0.0542785852861685,0.0542785852861685,kton CO2-eq
+3,"Aanv. landbouw SBI 01: Landbouw, Dolomiet gebruik in de landbouw",1990,0.1894311848789778,0.0,0.1894311848789778,kton CO2-eq
+3,"Aanv. landbouw SBI 01: Landbouw, Dolomiet gebruik in de landbouw",2023,0.007953695910668667,0.0,0.007953695910668667,kton CO2-eq
+3,"Aanv. landbouw SBI 01: Landbouw, Kalk gebruik in de landbouw",1990,0.03094434008932584,0.0,0.03094434008932584,kton CO2-eq
+3,"Aanv. landbouw SBI 01: Landbouw, Kalk gebruik in de landbouw",2023,0.016300728911004703,0.0,0.016300728911004703,kton CO2-eq
+3,Aanwending van dierlijke mest,2023,0.0,0.6155703860296745,0.6155703860296745,kton CO2-eq
+3,Aanwending van dierlijke mest op natuurterreinen en bij particulieren,2023,0.0,0.08123433967231286,0.08123433967231286,kton CO2-eq
+3,Aanwending van kunstmest,2023,0.0,1.07621787347316,1.07621787347316,kton CO2-eq
+3,"Aanwending van ureum, landbouw",1990,0.002029914357497293,0.0,0.002029914357497293,kton CO2-eq
+3,"Aanwending van ureum, landbouw",2023,0.08358817880266536,0.0,0.08358817880266536,kton CO2-eq
+3,Emissies t.g.v. gewasresten,2023,0.0,0.10755799808364606,0.10755799808364606,kton CO2-eq
+3,Emissies t.g.v. histosols,2023,0.0,1.2490955566688458,1.2490955566688458,kton CO2-eq
+3,Emissies t.g.v. moerige gronden,2023,0.0,0.6977949241329607,0.6977949241329607,kton CO2-eq
+3,"Gebruik compost, landbouw",2023,0.0,0.004091951437278131,0.004091951437278131,kton CO2-eq
+3,Gebruik zuiveringsslib,2023,0.0,0.0003664052233730045,0.0003664052233730045,kton CO2-eq
+3,Graslandvernieuwing,2023,0.0,0.03946605216430979,0.03946605216430979,kton CO2-eq
+3,Mineralisatie/immobilisatie door verliezen/verhogingen van het organische stofgehalte van bodems,2023,0.0,0.12411658455587442,0.12411658455587442,kton CO2-eq
+3,"Particulieren, (muil-)ezels, fermentatie",2023,0.0,0.00028360807592072476,0.00028360807592072476,kton CO2-eq
+3,"Particulieren, (muil-)ezels, mest in stallen + opslag",2023,0.0,4.664057791602977e-05,4.664057791602977e-05,kton CO2-eq
+3,"Particulieren, (muil-)ezels, weidemest",2023,0.0,8.868106300561383e-06,8.868106300561383e-06,kton CO2-eq
+3,"Particulieren, aanwending van compost",2023,0.0,0.0038823412654198845,0.0038823412654198845,kton CO2-eq
+3,"Particulieren, aanwending van kunstmest",2023,0.0,0.10219179249638498,0.10219179249638498,kton CO2-eq
+3,"Particulieren, alle weidedieren, weidemest",2023,0.0,0.5490397896843976,0.5490397896843976,kton CO2-eq
+3,"Particulieren, paarden en pony's, fermentatie",2023,0.0,0.55614758017033,0.55614758017033,kton CO2-eq
+3,"Particulieren, paarden en pony's, mest in stallen + opslag",2023,0.0,0.10521384623625113,0.10521384623625113,kton CO2-eq
+3,"Particulieren, paarden en pony's, weidemest",2023,0.0,0.016712115320369578,0.016712115320369578,kton CO2-eq
+3,"Particulieren, schapen, fermentatie",2023,0.0,0.03774670188842187,0.03774670188842187,kton CO2-eq
+3,"Particulieren, schapen, mest in stallen + opslag",2023,0.0,0.00025199096209663826,0.00025199096209663826,kton CO2-eq
+3,"Particulieren, schapen, mest in stallen + opslag CH4",2023,0.0,0.00015704832172555117,0.00015704832172555117,kton CO2-eq
+3,"Particulieren, schapen, weidemest CH4",2023,0.0,0.0007394358481244681,0.0007394358481244681,kton CO2-eq
+3,"Veestapel, (muil-)ezels, mest in stallen + opslag",2023,0.0,4.6244207614565676e-05,4.6244207614565676e-05,kton CO2-eq
+3,"Veestapel, (muil-)ezels, weidemest",2023,0.0,2.474783076668879e-05,2.474783076668879e-05,kton CO2-eq
+3,"Veestapel, geiten, mest in stallen + opslag",2023,0.0,0.0016835281010725244,0.0016835281010725244,kton CO2-eq
+3,"Veestapel, jongvee fokkerij, mest in stallen + opslag",2023,0.0,0.25404673731025723,0.25404673731025723,kton CO2-eq
+3,"Veestapel, jongvee mesterij, mest in stallen + opslag",2023,0.0,0.06528649637677665,0.06528649637677665,kton CO2-eq
+3,"Veestapel, melkkoeien, mest in stallen + opslag",2023,0.0,1.3305762513085522,1.3305762513085522,kton CO2-eq
+3,"Veestapel, melkkoeien, weidemest",2023,0.0,0.020982288007874175,0.020982288007874175,kton CO2-eq
+3,"Veestapel, paarden en pony's, fermentatie",2023,0.0,0.1878868058124174,0.1878868058124174,kton CO2-eq
+3,"Veestapel, paarden en pony's, mest in stallen + opslag",2023,0.0,0.035469270510559335,0.035469270510559335,kton CO2-eq
+3,"Veestapel, paarden en pony's, weidemest",2023,0.0,0.00439779348884422,0.00439779348884422,kton CO2-eq
+3,"Veestapel, rundvee jongvee + stieren, weidemest",2023,0.0,0.013359891496836421,0.013359891496836421,kton CO2-eq
+3,"Veestapel, schapen, mest in stallen + opslag",2023,0.0,0.0031948719125918334,0.0031948719125918334,kton CO2-eq
+3,"Veestapel, vleeskalveren, mest in stallen + opslag",2023,0.0,0.006185795284035586,0.006185795284035586,kton CO2-eq
+3,"Veestapel, zoog- en weidekoeien, mest in stallen + opslag",2023,0.0,0.028375834258442957,0.028375834258442957,kton CO2-eq
+3,"Veestapel, zoog- en weidekoeien, weidemest",2023,0.0,0.003339250221296373,0.003339250221296373,kton CO2-eq
+3.A.1,"Veestapel, melkkoeien NW, fermentatie",2023,0.0,4.607749864477566,4.607749864477566,kton CO2-eq
+3.A.1,"Veestapel, rundvee jongvee + stieren, fermentatie",2023,0.0,1.3326990615255063,1.3326990615255063,kton CO2-eq
+3.A.1,"Veestapel, zoog- en weidekoeien, fermentatie",2023,0.0,0.32840107139403807,0.32840107139403807,kton CO2-eq
+3.A.2,"Veestapel, schapen, fermentatie",2023,0.0,0.45754039231754157,0.45754039231754157,kton CO2-eq
+3.A.4,"Veestapel, (muil-)ezels, fermentatie",2023,0.0,0.0002811978609625668,0.0002811978609625668,kton CO2-eq
+3.A.4,"Veestapel, geiten, fermentatie",2023,0.0,0.004143859917598587,0.004143859917598587,kton CO2-eq
+3.B.1,"Veestapel, jongvee fokkerij, mest be(ver)werking",2023,0.0,1.0447105436064034e-05,1.0447105436064034e-05,kton CO2-eq
+3.B.1,"Veestapel, melkkoeien, mest be(ver)werking",2023,0.0,6.15357358657762e-05,6.15357358657762e-05,kton CO2-eq
+3.B.1,"Veestapel, vleeskalveren, mest be(ver)werking",2023,0.0,0.00020782694786659778,0.00020782694786659778,kton CO2-eq
+3.B.2,"Veestapel, schapen, mest in stallen + opslag CH4",2023,0.0,0.0019036352089123998,0.0019036352089123998,kton CO2-eq
+3.B.2,"Veestapel, schapen, weidemest CH4",2023,0.0,0.01107690251010345,0.01107690251010345,kton CO2-eq
+3.B.3,"Veestapel, fokvarkens, mest be(ver)werking",2023,0.0,0.00042059914911834025,0.00042059914911834025,kton CO2-eq
+3.B.3,"Veestapel, vleesvarkens, mest be(ver)werking",2023,0.0,0.0010017102243952886,0.0010017102243952886,kton CO2-eq
+3.B.4,"Veestapel, geiten, mest in stallen + opslag CH4",2023,0.0,0.00010774035785756324,0.00010774035785756324,kton CO2-eq
+3.B.4,"Veestapel, kalkoenen, mest be(ver)werking",2023,0.0,3.45392982768925e-07,3.45392982768925e-07,kton CO2-eq
+3.B.4,"Veestapel, leghennen, mest be(ver)werking",2023,0.0,7.395141823729569e-06,7.395141823729569e-06,kton CO2-eq
+3.B.4,"Veestapel, vleeskuikens, mest be(ver)werking",2023,0.0,6.415318870623641e-06,6.415318870623641e-06,kton CO2-eq
+3.B.5,Emissies indirect t.g.v. atmosferische depositie door mestmanagement,2023,0.0,0.014990121718847386,0.014990121718847386,kton CO2-eq
+3.D.1,"Veestapel, alle weidedieren, weidemest",2023,0.0,1.125109637094449,1.125109637094449,kton CO2-eq
+3.D.2.a,Emissies indirect t.g.v. atmosferische depositie door landbouwkundig bodemgebruik,2023,0.0,0.015684227481768145,0.015684227481768145,kton CO2-eq
+3.D.2.b,Emissies indirect t.g.v. N-uit- en afspoeling,2023,0.0,0.5321634387095546,0.5321634387095546,kton CO2-eq
+5.D.1,"RWZI emissies water- en sliblijn, individueel",1990,0.0,2.662930963142853,2.662930963142853,kton CO2-eq
+5.D.1,"RWZI emissies water- en sliblijn, individueel",2023,0.0,2.8950723888560725,2.8950723888560725,kton CO2-eq
+5.D.1,"RWZI spui van slibgistingsgas, CO2, individueel",1990,0.5270838,0.0,0.5270838,kton CO2-eq
+5.D.1,"RWZI spui van slibgistingsgas, CO2, individueel",2023,1.6352069999999999,0.0,1.6352069999999999,kton CO2-eq
+5.D.1,"RWZI spui van slibgistingsgas, individueel",1990,0.0,0.0007735,0.0007735,kton CO2-eq
+5.D.1,"RWZI spui van slibgistingsgas, individueel",2023,0.0,0.00046532281503862557,0.00046532281503862557,kton CO2-eq
+5.D.2,"Emissies methaan door lekverliezen uit anaërobe aWZI's, papierindustrie",1990,0.0,0.0005787255083750541,0.0005787255083750541,kton CO2-eq
+5.D.2,"Emissies methaan door lekverliezen uit anaërobe aWZI's, voeding/genotmidd. ind.",1990,0.0,0.01687358085350874,0.01687358085350874,kton CO2-eq
+5.D.2,"Emissies methaan door lekverliezen uit anaërobe aWZI's, voeding/genotmidd. ind.",2023,0.0,0.006612065749205573,0.006612065749205573,kton CO2-eq
+5.D.2,SBI 10-11: Vervaardiging van voedingsmiddelen en dranken (afvalwaterbehandeling),1990,0.0,0.007536499585838311,0.007536499585838311,kton CO2-eq
+5.D.2,SBI 10-11: Vervaardiging van voedingsmiddelen en dranken (afvalwaterbehandeling),2023,0.0,0.015386198000189326,0.015386198000189326,kton CO2-eq
+5.D.2,SBI 20-21: Vervaardiging van chemische- en farmaceutische produkten  (afvalwaterbehandeling),2023,0.0,0.002611230292383032,0.002611230292383032,kton CO2-eq
+5.D.3,Emissies indirect t.g.v. N-emissies afvalwater N2O,1990,0.0,0.2051716287638189,0.2051716287638189,kton CO2-eq
+5.D.3,Emissies indirect t.g.v. N-emissies afvalwater N2O,2023,0.0,0.05740559254916136,0.05740559254916136,kton CO2-eq
+5.D.3,Emissies septic tanks,1990,0.0,0.15529499259912347,0.15529499259912347,kton CO2-eq
+5.D.3,Emissies septic tanks,2023,0.0,0.007563573739561898,0.007563573739561898,kton CO2-eq
+5.D.3,Indirecte emissies uit oppervlaktewater t.g.v. CZV-emissies afvalwater,1990,0.0,0.4962785061522737,0.4962785061522737,kton CO2-eq
+5.D.3,Indirecte emissies uit oppervlaktewater t.g.v. CZV-emissies afvalwater,2023,0.0,0.2456863025887648,0.2456863025887648,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Afvalsector",1990,0.0058069921680811,0.0,0.0058069921680811,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Afvalsector",2023,0.0013074218447225424,0.0,0.0013074218447225424,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Bouw",1990,0.07436465845273116,0.0,0.07436465845273116,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Bouw",2023,0.015664403308164192,0.0,0.015664403308164192,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Consumenten",1990,0.13155971149161147,0.0,0.13155971149161147,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Consumenten",2023,0.13928782842062226,0.0,0.13928782842062226,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Energie",1990,0.054651386672412434,0.0,0.054651386672412434,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Energie",2023,0.005490081846370193,0.0,0.005490081846370193,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, HDO",1990,0.18313912961721282,0.0,0.18313912961721282,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, HDO",2023,0.07453136732532421,0.0,0.07453136732532421,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Industrie",1990,0.44848845905356094,0.0,0.44848845905356094,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Industrie",2023,0.08168236185390615,0.0,0.08168236185390615,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Landbouw",1990,0.33646741522307316,0.0,0.33646741522307316,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Landbouw",2023,0.2663157316843554,0.0,0.2663157316843554,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Raffinaderijen",1990,0.05015386605807506,0.0,0.05015386605807506,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Raffinaderijen",2023,0.0073831431115443475,0.0,0.0073831431115443475,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Verkeer en Vervoer",1990,0.13214247806239898,0.0,0.13214247806239898,kton CO2-eq
+ind_CO2,"Indirect CO2 van NMVOC, Verkeer en Vervoer",2023,0.007817604097280545,0.0,0.007817604097280545,kton CO2-eq
+out_of_scope,Binnenvaart internationaal,1990,0.03596976898907253,0.00028705934622069447,0.03625682833529323,kton CO2-eq
+out_of_scope,Binnenvaart internationaal,2023,0.01410784576894967,0.00012551524686674542,0.014233361015816416,kton CO2-eq
+out_of_scope,Binnenvaart internationaal duwvaart,2023,0.0028967852348347825,2.229418699013706e-05,0.0029190794218249194,kton CO2-eq
+out_of_scope,Niet-landbouwbodems,1990,0.0,2.853580501253068,2.853580501253068,kton CO2-eq
+out_of_scope,Niet-landbouwbodems,2023,0.0,3.239281680777541,3.239281680777541,kton CO2-eq
+out_of_scope,"Vliegverkeer, LTO, internationaal, Approach",2023,0.00033779253172247774,2.508229280510575e-06,0.0003403007610029883,kton CO2-eq
+out_of_scope,"Vliegverkeer, LTO, internationaal, Climb Out",2023,0.00045669474159976944,3.387446622802662e-06,0.0004600821882225721,kton CO2-eq

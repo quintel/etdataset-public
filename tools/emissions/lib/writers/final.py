@@ -8,7 +8,7 @@ from __future__ import annotations
 from pathlib import Path
 import pandas as pd
 
-from ..config import folder_name
+from ..config import final_path
 
 
 class FinalWriter:
@@ -41,15 +41,7 @@ class FinalWriter:
         Returns:
             Path to written file
         """
-        folder = folder_name(dataset)
-        output_path = (
-            self.output_dir
-            / folder
-            / str(analysis_year)
-            / "15_emissions"
-            / "emissions.csv"
-        )
-
+        output_path = final_path(self.output_dir, dataset, analysis_year)
         output_path.parent.mkdir(parents=True, exist_ok=True)
 
         long_df = self._stack_years_to_long(year_data)

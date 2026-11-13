@@ -16,9 +16,9 @@ tp_road_total_gasoline_mix_co2:
     - variable: tp_car_gasoline_co2_motorway
     - variable: tp_car_gasoline_co2_road
     - variable: tp_car_gasoline_co2_built_env
-    - variable: tp_motorcycle_co2_motorway
-    - variable: tp_motorcycle_co2_road
-    - variable: tp_motorcycle_co2_built_env
+    - variable: tp_motorcycle_gasoline_co2_motorway
+    - variable: tp_motorcycle_gasoline_co2_road
+    - variable: tp_motorcycle_gasoline_co2_built_env
     - variable: tp_van_gasoline_co2_motorway
     - variable: tp_van_gasoline_co2_road
     - variable: tp_van_gasoline_co2_built_env

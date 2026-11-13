@@ -21,11 +21,11 @@ tp_road_total_diesel_mix_co2:
     - variable: tp_car_diesel_co2_road
     - variable: tp_car_diesel_co2_motorway
     - variable: tp_van_diesel_co2_built_env
-    - variable: tp_truck_co2_built_env
+    - variable: tp_truck_diesel_co2_built_env
     - variable: tp_van_diesel_co2_road
-    - variable: tp_truck_co2_road
+    - variable: tp_truck_diesel_co2_road
     - variable: tp_van_diesel_co2_motorway
-    - variable: tp_truck_co2_motorway
+    - variable: tp_truck_diesel_co2_motorway
     - variable: tp_bus_diesel_co2_built_env
     - variable: tp_bus_diesel_co2_road
     - variable: tp_bus_diesel_co2_motorway

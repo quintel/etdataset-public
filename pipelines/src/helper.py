@@ -219,7 +219,7 @@ def fill_template_with_uniform_value_etlocal_data(key, value, df_template_local)
 def compare_template_with_verification(
     df_template_local,
     key,
-    verification_file_path=Path("Specific for 2023 dataset update", "Values_2019_verification.xlsx"),
+    verification_file_path=Path("Archive (pre-2023 dataset update)", "Values_2019_verification.xlsx"),
 ):
     """
     Compare ETLocal template values with verification data for a specific key across municipalities.
