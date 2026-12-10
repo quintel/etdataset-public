@@ -87,8 +87,7 @@ Rows where **both** CH₄ and N₂O are flagged as non-occurring ("NO") in the C
 
 ## Other notes
 
-- Singapore 1990 emissions data is based on 2000 emissions data as this is the
-  earliest available emission data in CRT categorisation.
+- The Singapore and nl (2015) datasets have been retired in December 2026: this dataset should be removed from the pipeline.
 - EU27_european_union_27_countries (2019) uses UNFCCC API party code `EUA`. This represents
   the EU's own UNFCCC submission, which covers the post-Brexit EU27 composition (Croatia in, UK out). This is in line with how the EU27 dataset is defined in the ETM.
 - The emissions.csv file for Great Britain 2019 is determined based on UK 2019 minus Northern Ireland 2018. The source file used for Northern Ireland also contains emission data for England, Wales and Scotland for 2019. A future improvement is to generate the Great Britain emission data based on the same source file instead of the current subtraction approach.
